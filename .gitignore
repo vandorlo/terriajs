@@ -1,24 +1,27 @@
-# Update .prettierignore whenever this file changes
-docs/
+# heavy stuff to ignore
 node_modules/
-.idea/
+dist/
 build/
-error.log
-output.log
-npm-debug.log
+.cache/
+coverage/
+*.log
 .DS_Store
+.idea/
+.history/
+ts-out/
+*.swp
 terria.lib.js
 terriajs-server.log
 terriajs.pid
-/wwwroot/doc/
-/wwwroot/schema/
-/wwwroot/user-guide/
-/coverage/
 package-lock.json
-*.swp
-dist
-.history/
-ts-out/
 
 # Catalog index generation files
 catalog-index*.json
+
+# keep these tracked in the app:
+!wwwroot/
+!wwwroot/index.html
+!wwwroot/cesium-ion-oauth2.html
+!wwwroot/images/**
+!wwwroot/data/**
+!wwwroot/locales/**
